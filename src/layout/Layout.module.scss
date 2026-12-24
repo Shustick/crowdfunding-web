@@ -1,0 +1,38 @@
+.layout {
+  height: 100dvh;
+  overflow: hidden;
+  background-color: #ffffff;
+}
+
+.homeLayout {
+  background-color: #f0fee2;
+}
+
+.main {
+  height: 100%;
+  padding: 115px 100px 129px 100px;
+  overflow-x: hidden;
+  overflow-y: auto;
+  background-color: transparent;
+  scrollbar-width: thin;
+  scrollbar-color: #b8c2b0 transparent;
+}
+
+@media (max-height: 900px) {
+  .main {
+    padding-bottom: 48px;
+  }
+}
+
+@media (max-height: 750px) {
+  .main {
+    padding-bottom: 24px;
+  }
+}
+
+@media (max-width: 1600px) {
+  .main {
+    padding-right: 60px;
+    padding-left: 60px;
+  }
+}

@@ -1,0 +1,67 @@
+.toolbar {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 36px;
+}
+
+.resetLocationButton {
+  margin-right: auto;
+
+  color: #68d017;
+  background-color: transparent;
+  border: none;
+
+  font-family: inherit;
+  font-size: 16px;
+  cursor: pointer;
+
+  transition: color 180ms ease;
+
+  &:hover {
+    color: #356e12;
+  }
+}
+
+.mapButton {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+
+  min-width: 130px;
+  height: 48px;
+  padding: 8px 24px;
+
+  color: #ffffff;
+  background-color: #68d017;
+  border: 1px solid #68d017;
+  border-radius: 10px;
+
+  font-family: inherit;
+  font-size: 16px;
+  font-weight: 500;
+  cursor: pointer;
+
+  transition:
+    color 180ms ease,
+    background-color 180ms ease;
+
+  svg {
+    width: 24px;
+    height: 24px;
+    flex-shrink: 0;
+  }
+
+  &:hover {
+    color: #68d017;
+    background-color: transparent;
+  }
+}
+
+@media (max-width: 650px) {
+  .toolbar {
+    flex-wrap: wrap;
+    gap: 16px;
+  }
+}

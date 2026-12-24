@@ -1,0 +1,129 @@
+.dialog {
+  width: min(420px, calc(100% - 32px));
+  margin: auto;
+  padding: 0;
+
+  color: #222222;
+  background-color: #ffffff;
+  border: 1px solid #dddddd;
+  border-radius: 10px;
+
+  font-family: 'DM Sans', sans-serif;
+
+  &::backdrop {
+    background-color: rgb(0 0 0 / 30%);
+  }
+}
+
+.form {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+
+  padding: 32px;
+}
+
+.title {
+  margin: 0;
+
+  font-size: 24px;
+  font-weight: 500;
+}
+
+.balance {
+  margin: 0;
+
+  color: #777777;
+  font-size: 14px;
+}
+
+.field {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+
+  font-size: 16px;
+}
+
+.input {
+  width: 100%;
+  height: 48px;
+  padding: 8px 16px;
+
+  color: #222222;
+  background-color: transparent;
+  border: 1px solid #aaaaaa;
+  border-radius: 10px;
+
+  font-family: inherit;
+  font-size: 16px;
+
+  &:focus {
+    border-color: #68d017;
+    outline: 1px solid #68d017;
+  }
+
+  &::-webkit-inner-spin-button,
+  &::-webkit-outer-spin-button {
+    appearance: none;
+    margin: 0;
+  }
+
+  &[type='number'] {
+    appearance: textfield;
+  }
+}
+
+.error {
+  margin: 0;
+
+  color: #d32f2f;
+  font-size: 14px;
+}
+
+.actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 16px;
+}
+
+.cancelButton,
+.confirmButton {
+  min-width: 100px;
+  height: 48px;
+  padding: 8px 16px;
+
+  border: 1px solid;
+  border-radius: 10px;
+
+  font-family: inherit;
+  font-size: 16px;
+  cursor: pointer;
+
+  transition:
+    color 180ms ease,
+    background-color 180ms ease,
+    border-color 180ms ease;
+}
+
+.cancelButton {
+  color: #222222;
+  background-color: transparent;
+  border-color: #222222;
+
+  &:hover {
+    color: #68d017;
+    border-color: #68d017;
+  }
+}
+
+.confirmButton {
+  color: #ffffff;
+  background-color: #68d017;
+  border-color: #68d017;
+
+  &:hover {
+    color: #68d017;
+    background-color: transparent;
+  }
+}

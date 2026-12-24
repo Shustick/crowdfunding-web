@@ -1,0 +1,276 @@
+.page {
+  margin-top: 30px;
+  display: flex;
+  flex-direction: column;
+  gap: 54px;
+}
+
+.title {
+  align-self: flex-start;
+  padding: 0 22px 15px;
+
+  color: #222222;
+  font-family: 'DM Sans', sans-serif;
+  font-size: 24px;
+  font-weight: 400;
+  line-height: 31px;
+
+  border-bottom: 5px solid #68d017;
+}
+
+.overview {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 24px;
+}
+
+.balance {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.balanceLabel {
+  color: #777777;
+  font-size: 18px;
+}
+
+.balanceValue {
+  color: #222222;
+  font-family: 'DM Serif Text', serif;
+  font-size: 56px;
+  font-weight: 400;
+  line-height: 1.2;
+  font-variant-numeric: tabular-nums;
+}
+
+.actions {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+}
+
+.withdrawButton,
+.addFundsButton {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+
+  min-width: 150px;
+  height: 48px;
+  padding: 8px 24px;
+
+  border: 1px solid;
+  border-radius: 10px;
+
+  font-family: inherit;
+  font-size: 16px;
+  font-weight: 500;
+  cursor: pointer;
+
+  transition:
+    color 180ms ease,
+    background-color 180ms ease,
+    border-color 180ms ease;
+}
+
+.withdrawButton {
+  color: #222222;
+  background-color: transparent;
+  border-color: #222222;
+
+  &:hover {
+    color: #68d017;
+    border-color: #68d017;
+  }
+}
+
+.addFundsButton {
+  color: #ffffff;
+  background-color: #68d017;
+  border-color: #68d017;
+
+  &:hover {
+    color: #68d017;
+    background-color: transparent;
+  }
+}
+
+.actionIcon {
+  font-size: 24px;
+  font-weight: 400;
+  line-height: 1;
+}
+
+.history {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.toolbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+}
+
+.historyTitle {
+  color: #222222;
+  font-family: 'DM Sans', sans-serif;
+  font-size: 24px;
+  font-weight: 500;
+}
+
+.tableWrapper {
+  overflow-x: auto;
+}
+
+.table {
+  width: 100%;
+  min-width: 600px;
+
+  border-collapse: collapse;
+
+  th {
+    padding: 16px 0;
+
+    color: #899082;
+    border-bottom: 1px solid #cccccc;
+
+    font-size: 16px;
+    font-weight: 400;
+    text-align: left;
+  }
+
+  td {
+    padding: 24px 0;
+
+    border-bottom: 1px solid #e5e5e5;
+
+    font-size: 16px;
+    vertical-align: middle;
+  }
+
+  th:nth-child(1) {
+    width: 40%;
+  }
+
+  th:nth-child(2) {
+    width: 25%;
+  }
+
+  th:nth-child(3),
+  td:nth-child(3) {
+    width: 20%;
+    text-align: right;
+  }
+
+  th:last-child,
+  td:last-child {
+    text-align: right;
+  }
+}
+
+.transaction {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.transactionIcon {
+  display: flex;
+  flex-shrink: 0;
+  align-items: center;
+  justify-content: center;
+
+  width: 24px;
+  height: 24px;
+
+  color: #777777;
+  font-size: 24px;
+
+  svg {
+    width: 24px;
+    height: 24px;
+  }
+}
+
+.transactionInfo {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.transactionName {
+  color: #222222;
+  font-weight: 500;
+}
+
+.description {
+  color: #899082;
+  font-size: 14px;
+}
+
+.date {
+  color: #777777;
+}
+
+.amount {
+  color: #222222;
+  font-weight: 500;
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+
+.positive {
+  color: #529a19;
+}
+
+.status {
+  color: #529a19;
+}
+
+.table .empty {
+  padding: 40px 0;
+
+  color: #899082;
+  text-align: center;
+}
+
+@media (max-width: 900px) {
+  .balanceValue {
+    font-size: 44px;
+  }
+
+  .actions {
+    gap: 16px;
+  }
+}
+
+@media (max-width: 650px) {
+  .page {
+    gap: 32px;
+  }
+
+  .overview {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .actions {
+    flex-wrap: wrap;
+  }
+
+  .toolbar {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 16px;
+  }
+
+  .balanceValue {
+    font-size: 40px;
+  }
+}

@@ -1,0 +1,27 @@
+.page {
+  display: flex;
+  flex-direction: column;
+  gap: 150px;
+  padding-top: 115px;
+}
+
+@media (max-height: 900px) {
+  .page {
+    padding-top: 40px;
+    gap: 48px;
+  }
+}
+
+@media (max-height: 750px) {
+  .page {
+    padding-top: 24px;
+    gap: 32px;
+  }
+}
+
+@media (max-width: 1024px) {
+  .page {
+    padding-top: 40px;
+    gap: 48px;
+  }
+}

@@ -1,0 +1,53 @@
+.contacts {
+  display: flex;
+  flex-direction: column;
+  gap: 32px;
+
+  font-style: normal;
+}
+
+.contact {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.icon {
+  display: flex;
+  flex-shrink: 0;
+  align-items: center;
+  justify-content: center;
+
+  color: #68d017;
+}
+
+.info {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.label {
+  margin: 0;
+
+  color: #222222;
+  font-size: 20px;
+  font-weight: 500;
+}
+
+.value {
+  margin: 0;
+
+  color: #777777;
+  font-size: 16px;
+  font-weight: 400;
+  text-decoration: none;
+}
+
+a.value {
+  transition: color 180ms ease;
+
+  &:hover {
+    color: #68d017;
+  }
+}

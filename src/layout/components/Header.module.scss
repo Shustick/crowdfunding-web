@@ -1,0 +1,172 @@
+.header {
+  width: 100%;
+  height: 115px;
+  padding: 35px 100px;
+  position: fixed;
+  z-index: 999;
+  display: flex;
+  gap: 40px;
+  justify-content: flex-end;
+  background-color: inherit;
+}
+
+.nav {
+  display: flex;
+  align-items: center;
+  gap: 40px;
+}
+
+.link {
+  position: relative;
+
+  font-size: 24px;
+  color: #899082;
+
+  transition: color 200ms ease;
+
+  &::after {
+    position: absolute;
+    right: 0;
+    bottom: -12px;
+    left: 0;
+
+    height: 5px;
+
+    background-color: #68d017;
+    border-radius: 4px 4px 0 0;
+
+    transform: scaleY(0);
+    transform-origin: bottom;
+    transition: transform 200ms ease;
+
+    content: '';
+  }
+
+  &:hover,
+  &.activeLink {
+    color: #222222;
+
+    &::after {
+      transform: scaleY(1);
+    }
+  }
+}
+
+.cartButton {
+  position: relative;
+  text-align: center;
+  transition: color 200ms ease;
+
+  &:hover {
+    color: #68d017;
+  }
+}
+
+.cartCounter {
+  position: absolute;
+  text-align: center;
+  top: 2px;
+  right: -5px;
+  width: 14px;
+  height: 14px;
+  padding: 1px;
+  border-radius: 50%;
+  font-size: 9px;
+  color: #ffffff;
+  background-color: #68d017;
+}
+
+.profileButton {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  transition: color 200ms ease;
+
+  &:hover {
+    color: #68d017;
+  }
+}
+
+.avatar {
+  width: 46px;
+  height: 46px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.burgerButton {
+  display: none;
+  align-items: center;
+  justify-content: center;
+
+  width: 40px;
+  height: 40px;
+
+  color: #222222;
+  cursor: pointer;
+
+  transition: color 200ms ease;
+
+  &:hover {
+    color: #68d017;
+  }
+}
+
+@media (max-width: 900px) {
+  .header {
+    padding-right: 24px;
+    padding-left: 24px;
+  }
+
+  .burgerButton {
+    display: flex;
+  }
+
+  .nav {
+    position: absolute;
+    top: 100%;
+    right: 0;
+    left: 0;
+
+    display: none;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 10px;
+
+    padding: 24px;
+
+    background-color: inherit;
+    border-top: 1px solid #e5e5e5;
+    box-shadow: 0 8px 16px rgb(0 0 0 / 8%);
+  }
+
+  .navOpen {
+    display: flex;
+  }
+
+  .link {
+    padding: 12px 16px;
+
+    &::after {
+      top: 0;
+      bottom: 0;
+      left: 0;
+      right: auto;
+
+      width: 5px;
+      height: 100%;
+
+      border-radius: 0 4px 4px 0;
+
+      transform: scaleX(0);
+      transform-origin: left;
+    }
+
+    &:hover,
+    &.activeLink {
+      &::after {
+        transform: scaleX(1);
+      }
+    }
+  }
+}

@@ -1,0 +1,96 @@
+.sort {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: #474747;
+  font-size: 16px;
+}
+
+.sortControl {
+  position: relative;
+  display: flex;
+  align-items: center;
+  cursor: pointer;
+  transition: color 180ms ease;
+
+  svg {
+    position: absolute;
+    right: 0;
+    pointer-events: none;
+    transition: transform 180ms ease;
+  }
+
+  &:hover {
+    color: #68d017;
+  }
+
+  &:has(.sortSelect:open) {
+    svg {
+      transform: rotate(180deg);
+    }
+  }
+}
+
+.sortSelect {
+  appearance: none;
+  field-sizing: content;
+  padding-right: 26px;
+  color: inherit;
+  background-color: transparent;
+  border: none;
+  font-family: inherit;
+  font-size: 20px;
+  font-weight: 500;
+  cursor: pointer;
+
+  &:focus-visible {
+    outline: 1px solid #68d017;
+    border-radius: 4px;
+  }
+
+  @supports (appearance: base-select) {
+    appearance: base-select;
+
+    &::picker-icon {
+      display: none;
+    }
+
+    &::picker(select) {
+      appearance: base-select;
+      position-area: bottom span-right;
+      position-try-fallbacks: none;
+      min-width: 180px;
+      margin-top: 8px;
+      padding: 6px;
+      background-color: #ffffff;
+      border: 1px solid #eaeaea;
+      border-radius: 12px;
+      box-shadow: 0 4px 16px rgba(0, 0, 0, 0.1);
+    }
+
+    option {
+      padding: 10px 14px;
+      color: #18231a;
+      background-color: transparent;
+      border-radius: 6px;
+      font-size: 16px;
+      font-weight: 400;
+      cursor: pointer;
+      transition: background-color 150ms ease;
+
+      &:checked {
+        color: #356e12;
+        background-color: #f0fee2;
+      }
+
+      &:hover,
+      &:focus-visible {
+        background-color: #e5f7d5;
+      }
+
+      &::checkmark {
+        display: none;
+      }
+    }
+  }
+}

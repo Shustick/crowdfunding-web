@@ -1,4 +1,7 @@
 ## Ссылка
+https://crowdfunding-web-psi.vercel.app/
+
+(Для корректной работы запросов к DummyJSON может потребоваться VPN)
 
 ## Запуск проекта
 

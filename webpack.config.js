@@ -104,8 +104,17 @@ export default (_, argv) => {
       open: true,
       hot: true,
       historyApiFallback: true,
+      proxy: [
+        {
+          context: ['/api/dummyjson'],
+          target: 'https://dummyjson.com',
+          changeOrigin: true,
+          pathRewrite: {
+            '^/api/dummyjson': '',
+          },
+        },
+      ],
     },
-
     optimization: {
       splitChunks: {
         chunks: 'all',

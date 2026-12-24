@@ -36,3 +36,9 @@
     padding-left: 60px;
   }
 }
+
+@media (max-width: 768px) {
+  .main {
+    padding: 85px 12px 30px 12px;
+  }
+}

@@ -78,3 +78,23 @@
     opacity: 0.6;
   }
 }
+
+@media (max-width: 768px) {
+  .benefits {
+    gap: 20px;
+  }
+
+  .card {
+    flex: 1 1 280px;
+    min-width: 0;
+    max-width: 400px;
+    padding: 10px;
+    border-radius: 12px;
+  }
+
+  .description {
+    padding: 10px 8px;
+    font-size: 18px;
+    border-radius: 8px;
+  }
+}

@@ -4,11 +4,12 @@ import type { LocationsResponse } from './types';
 export const locationsApi = baseApi.injectEndpoints({
   endpoints: (builder) => ({
     getLocations: builder.query<LocationsResponse, void>({
-      query: () => 'https://dummyjson.com/c/158d-5a94-4405-b21c',
+      query: () => 'c/158d-5a94-4405-b21c',
     }),
+
     searchLocations: builder.query<LocationsResponse, string>({
       query: (search) => ({
-        url: 'https://dummyjson.com/c/408e-3f12-48b6-9929',
+        url: 'c/408e-3f12-48b6-9929',
         params: {
           search,
         },
